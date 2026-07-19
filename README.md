@@ -1,4 +1,4 @@
-# Random Joke Generator 😂
+# Random Joke Generator 
 
 A beginner-friendly JavaScript project that fetches a random joke from a 
 public API and displays it on the page — no page reload needed.
